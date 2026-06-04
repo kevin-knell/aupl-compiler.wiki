@@ -1,7 +1,7 @@
 ## Project Structure
 - every `.aupl` file is a class or similar language element.
 
----
+***
 
 [File-Header](https://github.com/kevin-knell/aupl-compiler/wiki/File-Header)
 
